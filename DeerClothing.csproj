@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFramework>net6.0</TargetFramework>
+		<LangVersion>Latest</LangVersion>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<DebugType>embedded</DebugType>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="MonsieurMeh.Modding.TLD.Il2CppAssemblies.Windows" Version="2.58.0" />
+	</ItemGroup>
+	<ItemGroup>
+		<Reference Include="ModSettings">
+			<HintPath>G:\Steam\steamapps\common\TheLongDark\Mods\ModSettings.dll</HintPath>
+		</Reference>
+		<Reference Include="ModComponent">
+			<HintPath>G:\Steam\steamapps\common\TheLongDark\Mods\ModComponent.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+</Project>
