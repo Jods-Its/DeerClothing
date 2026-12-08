@@ -1,0 +1,26 @@
+{
+    "GAMEPLAY_DeerSkinCoat" : {
+                            "English" : "Deerskin Coat",
+							"Spanish (Spain)" : "Abrigo de piel de ciervo"
+    },
+    "GAMEPLAY_DeerSkinCoatDescription" : {
+                            "English" : "Warm, supple and tough. Allows great balance of mobility and warmth. You won't feel encumbered wearing this.",
+							"Spanish (Spain)" : "Cálido, flexible y duradero. Otorga un punto intermedio entre mobilidad y calidez. No te sentirás cargado con esto puesto."
+    },
+	"GAMEPLAY_DeerSkinGloves" : {
+                            "English" : "Deerskin Mittens",
+							"Spanish (Spain)" : "Manoplas de piel de ciervo"
+    },
+    "GAMEPLAY_DeerSkinGlovesDescription" : {
+                            "English" : "Warm and supple. Allows great balance of mobility and warmth. You are a little clumsier, but it's like petting a deer 24/7.",
+							"Spanish (Spain)" : "Cálidas y flexibles. Otorga un punto intermedio entre mobilidad y calidez. Eres un poco más torpe, pero es como acariciar un ciervo 24/7."
+    },
+	"GAMEPLAY_DeerSkinHat" : {
+                            "English" : "Deerskin Cap",
+							"Spanish (Spain)" : "Gorra de piel de ciervo"
+    },
+    "GAMEPLAY_DeerSkinHatDescription" : {
+                            "English" : "Warm and supple. Allows great balance of mobility and warmth. Does not cover your face, but your ears are protected.",
+							"Spanish (Spain)" : "Cálida y flexible. Otorga un punto intermedio entre mobilidad y calidez. No te cubre la cara, pero tus orejas están protejidas."
+    }
+}
